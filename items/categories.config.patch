@@ -1,0 +1,15 @@
+[
+    [
+        { 
+            "op" : "add",
+            "path" : "/labels/processor",
+            "value" : "Processing Station"
+        },
+        { 
+            "op" : "add",
+            "path" : "/labels/transmitter",
+            "value" : "Transmitter"
+        }
+        
+    ]
+]

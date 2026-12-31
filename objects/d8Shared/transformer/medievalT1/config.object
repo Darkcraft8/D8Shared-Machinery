@@ -1,0 +1,55 @@
+{
+  "objectName" : "d8Shared_Machinery_medieval_transformer_t1",
+  "colonyTags" : ["medieval", "glitch"],
+  "printable" : false,
+  "rarity" : "common",
+  "description" : "Transfer object resources from point A to B.",
+  "shortdescription" : "^cyan;Transformer^reset;",
+  "category" : "transmitter",
+  "price" : 15,
+
+  "tooltipFields" : {
+    "rarityLabel" : "Basic"
+  },
+
+  "breakDropOptions" : [],
+  
+  "apexDescription" : "replace me",
+  "avianDescription" : "replace me",
+  "floranDescription" : "replace me",
+  "glitchDescription" : "replace me",
+  "humanDescription" : "replace me",
+  "hylotlDescription" : "replace me",
+  "novakidDescription" : "replace me",
+
+  "inventoryIcon" : "normal.png",
+  "orientations" : [
+    {
+      "imageLayers" : [ { "image" : "normal.png" } ],
+      "imagePosition" : [-5, 0],
+
+      "direction" : "left",
+      "flipImages" : true,
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    },
+    {
+      "imageLayers" : [ { "image" : "normal.png" } ],
+      "imagePosition" : [-5, 0],
+
+      "direction" : "right",
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    }
+  ],
+    
+  "scripts" : ["/objects/d8Shared/transformer/transformer.lua"],
+  "resources" : {
+    "power" : {
+      "min" : 0,
+      "max" : 20
+    }
+  }
+}
