@@ -1,0 +1,5 @@
+{
+    "tungstenAxe" : "/test/recipe/craftTest.objRecipe",
+    "liquidWater_Passive" : "/test/recipe/liquideTest.objRecipe",
+    "poptop_hunt" : "/test/recipe/treasureTest.objRecipe"
+}

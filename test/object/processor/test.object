@@ -1,0 +1,65 @@
+{
+  "objectName" : "d8Shared_Machinery_test_processor",
+  "colonyTags" : [],
+  "printable" : false,
+  "rarity" : "Uncommon",
+  "description" : "replace me",
+  "shortdescription" : "Processor <Test>",
+  "category" : "crafting",
+  "price" : 15,
+
+  "tooltipFields" : {
+    "rarityLabel" : "^green;Uncommon"
+  },
+
+  "breakDropOptions" : [],
+  
+  "apexDescription" : "replace me",
+  "avianDescription" : "replace me",
+  "floranDescription" : "replace me",
+  "glitchDescription" : "replace me",
+  "humanDescription" : "replace me",
+  "hylotlDescription" : "replace me",
+  "novakidDescription" : "replace me",
+
+  "inventoryIcon" : "/objects/generic/perfectlygenericitem/perfectlygenericitemicon.png?hueshift=80",
+  "orientations" : [
+    {
+      "imageLayers" : [ { "image" : "/objects/generic/perfectlygenericitem/perfectlygenericitem.png?hueshift=80" } ],
+      "imagePosition" : [-5, 0],
+
+      "direction" : "left",
+      "flipImages" : true,
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    },
+    {
+      "imageLayers" : [ { "image" : "/objects/generic/perfectlygenericitem/perfectlygenericitem.png?hueshift=80" } ],
+      "imagePosition" : [-5, 0],
+
+      "direction" : "right",
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    }
+  ],
+  
+  "objectType" : "container",
+  "openSounds" : [ "/sfx/objects/chest_medium_open.ogg" ],
+  "closeSounds" : [ "/sfx/objects/chest_medium_close.ogg" ],
+  "slotCount" : 9,
+  "uiConfig" : "/interface/chests/chest<slots>.config",
+  "frameCooldown" : 5,
+  "autoCloseCooldown" : 3600,
+  
+  "scripts" : ["/shared/darkcraft8/indev/object/premade/processor.lua"],
+
+  "recipesList" : "/test/recipe/processor.recipeList",
+  "resources" : {
+    "power" : {
+      "min" : 0,
+      "max" : 1000
+    }
+  }
+}

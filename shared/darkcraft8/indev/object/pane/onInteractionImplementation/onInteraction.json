@@ -1,0 +1,61 @@
+{
+  "gui" : {
+    "background" : {
+      "type" : "background",
+      "fileBody" : "/assetmissing.png?crop;0;0;1;1"
+    },
+    "objectImage" : {
+      "type" : "image",
+      "position" : [40, 198],
+      "file" : "",
+      "centered" : true,
+      "maxSize" : [40, 40],
+      "minSize" : [40, 40]
+    },
+    "clear" : {
+      "type" : "button",
+      "base" : "/interface/button.png",
+      "hover" : "/interface/buttonhover.png",
+      "press" : "/interface/buttonhover.png",
+      "caption" : "Take all",
+      "position" : [52, 26]
+    },
+    "itemGrid" : {
+      "type" : "itemgrid",
+      "position" : [81, 157],
+      "dimensions" : [18, 17],
+      "spacing" : [19, 19],
+      "backingImage" : "/interface/inventory/empty.png"
+    },
+    "count" : {
+      "type" : "label",
+      "value" : "<slots> SLOTS",
+      "hAnchor" : "mid",
+      "position" : [120, 234]
+    },
+    "overlay" : {
+      "type" : "image",
+      "file" : "/interface/chests/shine49andup.png",
+      "position" : [0, 50]
+    },
+    "close" : {
+      "type" : "button",
+      "base" : "/interface/x.png",
+      "hover" : "/interface/xhover.png",
+      "pressed" : "/interface/xpress.png",
+      "pressedOffset" : [0, 0],
+      "position" : [143, 251]
+    }
+  },
+  "scripts" : [
+    "/shared/darkcraft8/indev/object/pane/onInteractionImplementation/onInteraction.lua"
+  ],
+  "scriptDelta" : 5,
+
+  "warnMessage" : {
+    "notScriptPane" : "onInteraction script for container is made for opening scriptPanes... pls check the object configuration"
+  },
+  "errMessage" : {
+    "missingActionAndOrData" : "Interact Action and/or Data not found!!! Closing Container Pane!"
+  }
+}

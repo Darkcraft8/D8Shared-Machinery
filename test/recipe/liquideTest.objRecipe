@@ -1,0 +1,11 @@
+{
+  "input" : [
+    { "item" : "ironbar", "count" : 1 }
+  ],
+  "resourceInput" : [], 
+  "duration" : 1,
+  "output" : { "item" : "liquidwater", "count" : 1 },
+  "groups" : [ "processor_passivegenerator", "processor_liquid", "processor_all" ],
+  "produceForDuration" : true,
+  "priority" : -1000
+}

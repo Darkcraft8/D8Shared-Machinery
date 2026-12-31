@@ -1,0 +1,13 @@
+{
+  "input" : [
+    { "item" : "tungstenbar", "count" : 3 },
+    { "item" : "climbingrope", "count" : 2 }
+  ],
+  "resourceInput" : [
+    { "resource" : "power", "count" : 30, "op" : ">=" }
+  ], 
+  "duration" : 1,
+  "output" : { "item" : "tungstenaxe", "count" : 1 },
+  "groups" : [ "processor_craftinganvil", "processor_weapons", "processor_all" ],
+  "priority" : 0
+}

@@ -1,0 +1,9 @@
+{
+  "author" : "Darkcraft8",
+  "description" : "A library mod centered around scripted objects.",
+  "friendlyName" : "Darkcraft8 Shared Files : Machinery",
+  "name" : "d8_sharedFiles_machinery",
+  "priority" : 2,
+  "tags" : "Miscellaneous",
+  "version" : "V1.0.0"
+}

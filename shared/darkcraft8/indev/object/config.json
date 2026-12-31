@@ -1,0 +1,23 @@
+{
+    "processor" : {
+        "defaultDuration" : 0.5,
+        "errMessage" : {
+            "missingState" : "object state %s, doesn't have a update function"
+        }
+    },
+    "resources" : {
+        "torque" : {
+            "icon" : "/assetmissing.png",
+            "rarity" : "common",
+            "shortdescription" : "Torque",
+            "description" : "Rotational force most commonly produced by turbine(s) and waterwheel(s)"
+        },
+        "power" : {
+            "icon" : "/assetmissing.png",
+            "rarity" : "common",
+            "shortdescription" : "Power",
+            "description" : "Standard energy used by most machine(s)"
+        }
+    },
+    "resourcesDefault" : {}
+}

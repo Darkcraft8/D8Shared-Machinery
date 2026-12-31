@@ -1,0 +1,13 @@
+{
+  "shortdescription" : "treasure test",
+  "input" : [
+  ],
+  "resourceInput" : [
+    { "resource" : "power", "count" : 1, "op" : ">=" }
+  ], 
+  "duration" : 1,
+  "output" : { "treasure" : "defaultFluffaloHarvest", "count" : 1 },
+  "resourceOutput" : [], 
+  "groups" : [ "processor_craftinganvil", "processor_weapons", "processor_all" ],
+  "priority" : -1
+}

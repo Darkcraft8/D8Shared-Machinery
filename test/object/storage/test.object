@@ -1,0 +1,46 @@
+{
+  "objectName" : "d8Shared_Machinery_test_storage",
+  "colonyTags" : [],
+  "printable" : false,
+  "rarity" : "Uncommon",
+  "description" : "replace me",
+  "shortdescription" : "Resource Storage <Test>",
+  "category" : "furniture",
+  "price" : 15,
+
+  "tooltipFields" : {
+    "rarityLabel" : "^green;Uncommon"
+  },
+  
+  "apexDescription" : "replace me",
+  "avianDescription" : "replace me",
+  "floranDescription" : "replace me",
+  "glitchDescription" : "replace me",
+  "humanDescription" : "replace me",
+  "hylotlDescription" : "replace me",
+  "novakidDescription" : "replace me",
+
+  "inventoryIcon" : "/objects/generic/perfectlygenericitem/perfectlygenericitemicon.png?hueshift=-40",
+  "orientations" : [
+    {
+      "imageLayers" : [ { "image" : "/objects/generic/perfectlygenericitem/perfectlygenericitem.png?hueshift=-40" } ],
+      "imagePosition" : [-5, 0],
+
+      "direction" : "left",
+      "flipImages" : true,
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    },
+    {
+      "imageLayers" : [ { "image" : "/objects/generic/perfectlygenericitem/perfectlygenericitem.png?hueshift=-40" } ],
+      "imagePosition" : [-5, 0],
+
+      "direction" : "right",
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    }
+  ]
+  
+}
